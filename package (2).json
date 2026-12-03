@@ -1,0 +1,14 @@
+{
+  "name": "vendor-mock-api",
+  "version": "1.0.0",
+  "description": "Mock paginated Vendor API for the Boomi vendor sync use case",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
